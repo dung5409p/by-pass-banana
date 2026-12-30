@@ -1,6 +1,6 @@
 -- Banana Cat Hub - keyless GitHub loader
--- Upload main.lua, vm.bin and this loader.lua to the same GitHub folder,
--- then replace BASE with your raw GitHub URL.
+-- Repository: https://github.com/dung5409p/by-pass-banana
+-- BASE already points to the repository raw URL.
 local BASE = "https://raw.githubusercontent.com/dung5409p/by-pass-banana/main/"
 
 -- Optional: only set this if the menu itself asks for a key.
